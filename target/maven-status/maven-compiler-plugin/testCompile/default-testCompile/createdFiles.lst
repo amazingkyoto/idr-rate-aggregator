@@ -1,0 +1,5 @@
+com/allobank/finance/strategy/LatestIDRRatesStrategyTest.class
+com/allobank/finance/strategy/HistoricalIDRUSDStrategyTest.class
+com/allobank/finance/DataInitializationIntegrationTest$TestConfig.class
+com/allobank/finance/DataInitializationIntegrationTest.class
+com/allobank/finance/strategy/SupportedCurrenciesStrategyTest.class

@@ -1,0 +1,16 @@
+com/allobank/finance/model/FrankfurterHistoricalResponse.class
+META-INF/spring-configuration-metadata.json
+com/allobank/finance/config/DataInitializationRunner.class
+com/allobank/finance/strategy/SupportedCurrenciesStrategy$1.class
+com/allobank/finance/config/FinanceApiProperties.class
+com/allobank/finance/service/FinanceService.class
+com/allobank/finance/config/WebClientFactoryBean.class
+com/allobank/finance/strategy/SupportedCurrenciesStrategy.class
+com/allobank/finance/strategy/HistoricalIDRUSDStrategy.class
+com/allobank/finance/controller/FinanceController.class
+com/allobank/finance/model/FrankfurterResponse.class
+com/allobank/finance/repository/FinanceDataRepository.class
+com/allobank/finance/FinanceApiApplication.class
+com/allobank/finance/repository/InMemoryFinanceDataRepository.class
+com/allobank/finance/strategy/IDRDataFetcher.class
+com/allobank/finance/strategy/LatestIDRRatesStrategy.class

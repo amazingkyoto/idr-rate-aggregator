@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "finance.api",
+      "type": "com.allobank.finance.config.FinanceApiProperties",
+      "sourceType": "com.allobank.finance.config.FinanceApiProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "finance.api.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.allobank.finance.config.FinanceApiProperties"
+    },
+    {
+      "name": "finance.api.timeout",
+      "type": "java.lang.Integer",
+      "sourceType": "com.allobank.finance.config.FinanceApiProperties"
+    }
+  ],
+  "hints": []
+}
